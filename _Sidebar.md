@@ -1,6 +1,4 @@
-**Wiki**
-
-* [FAQ](https://github.com/ThomasProg/MusicGenerationFramework/wiki/FAQ)
+[FAQ](https://github.com/ThomasProg/MusicGenerationFramework/wiki/FAQ)
 
 **Modules**
 
