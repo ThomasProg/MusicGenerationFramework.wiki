@@ -1,17 +1,18 @@
-[FAQ](https://github.com/ThomasProg/MusicGenerationFramework/wiki/FAQ)
-
-**Modules**
-
-* [Load Single MIDI](https://github.com/ThomasProg/MusicGenerationFramework/wiki/LoadSingleMIDI)
-* [Load All MIDI](LoadAllMIDI)
+- [Home](https://github.com/ThomasProg/MusicGenerationFramework/wiki/Home)
+- [FAQ](https://github.com/ThomasProg/MusicGenerationFramework/wiki/FAQ)
 
 
-<details>
-<summary>
-Section A
-</summary>
-<details>
-<summary>Section A.B.C.D</summary>
-Done!
-</details>
-</details>
+- Getting Started
+    - Using the framework
+    - Adding new modules
+
+- Machine Learning
+    - Fine-tuning ML models
+    - Making your own ML architectures
+    - Adding new ML modules
+
+- Modules
+    - [Load Single MIDI](https://github.com/ThomasProg/MusicGenerationFramework/wiki/LoadSingleMIDI)
+    - [Load All MIDI](LoadAllMIDI)
+
+
